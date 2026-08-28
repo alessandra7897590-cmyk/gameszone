@@ -1,0 +1,1654 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        GAMEZONE | Sua Loja Gamer
+    </title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- ========================================
+         CABEÇALHO
+    ========================================= -->
+
+    <header>
+
+        <nav class="navbar">
+
+
+            <!-- LOGO -->
+
+            <div class="logo">
+
+                GAME<span>ZONE</span>
+
+            </div>
+
+
+            <!-- MENU MOBILE -->
+
+            <button
+                class="menu-mobile"
+                id="menu-mobile"
+                type="button"
+            >
+                ☰
+            </button>
+
+
+            <!-- MENU -->
+
+            <ul
+                class="nav-links"
+                id="nav-links"
+            >
+
+                <li>
+                    <a href="#inicio">
+                        Início
+                    </a>
+                </li>
+
+
+                <li>
+                    <a href="#categorias">
+                        Categorias
+                    </a>
+                </li>
+
+
+                <li>
+                    <a href="#produtos">
+                        Produtos
+                    </a>
+                </li>
+
+
+                <li>
+                    <a href="#setup">
+                        Setup Gamer
+                    </a>
+                </li>
+
+
+                <li>
+                    <a href="#ofertas">
+                        Ofertas
+                    </a>
+                </li>
+
+
+                <li>
+                    <a href="#contato">
+                        Contato
+                    </a>
+                </li>
+
+            </ul>
+
+
+            <!-- BOTÕES -->
+
+            <div class="nav-icons">
+
+
+                <!-- LOGIN -->
+
+                <button
+                    class="login-button"
+                    id="loginBtn"
+                    type="button"
+                >
+
+                    👤 Entrar
+
+                </button>
+
+
+                <!-- CARRINHO -->
+
+                <button
+                    class="cart-button"
+                    id="cart-button"
+                    type="button"
+                >
+
+                    🛒
+
+                    <span id="cart-count">
+                        0
+                    </span>
+
+                </button>
+
+
+            </div>
+
+
+        </nav>
+
+    </header>
+
+
+
+    <!-- ========================================
+         INÍCIO / HERO
+    ========================================= -->
+
+    <section
+        class="hero"
+        id="inicio"
+    >
+
+        <div class="hero-content">
+
+
+            <p class="hero-small">
+
+                🎮 BEM-VINDO À GAMEZONE
+
+            </p>
+
+
+            <h1>
+
+                O FUTURO DO
+
+                <span>
+                    SEU JOGO
+                </span>
+
+                COMEÇA AQUI.
+
+            </h1>
+
+
+            <p class="hero-text">
+
+                Games, acessórios e equipamentos
+                para você elevar seu nível.
+
+            </p>
+
+
+            <div class="hero-buttons">
+
+
+                <a
+                    href="#produtos"
+                    class="btn-primary"
+                >
+
+                    EXPLORAR PRODUTOS
+
+                </a>
+
+
+                <a
+                    href="#ofertas"
+                    class="btn-secondary"
+                >
+
+                    VER OFERTAS
+
+                </a>
+
+
+            </div>
+
+
+        </div>
+
+
+        <div class="hero-image">
+
+            <div class="hero-controller">
+
+                🎮
+
+            </div>
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- ========================================
+         PROMOÇÃO
+    ========================================= -->
+
+    <section
+        class="promotion"
+        id="ofertas"
+    >
+
+
+        <div class="promotion-text">
+
+
+            <h2>
+
+                ⚡ OFERTA ESPECIAL
+
+            </h2>
+
+
+            <p>
+
+                Descontos exclusivos
+                em produtos selecionados!
+
+            </p>
+
+
+        </div>
+
+
+        <div class="countdown">
+
+
+            <div>
+
+                <span id="hours">
+                    00
+                </span>
+
+                <small>
+                    HORAS
+                </small>
+
+            </div>
+
+
+            <div>
+
+                <span id="minutes">
+                    00
+                </span>
+
+                <small>
+                    MIN
+                </small>
+
+            </div>
+
+
+            <div>
+
+                <span id="seconds">
+                    00
+                </span>
+
+                <small>
+                    SEG
+                </small>
+
+            </div>
+
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- ========================================
+         CATEGORIAS
+    ========================================= -->
+
+    <section
+        class="categories"
+        id="categorias"
+    >
+
+
+        <h2 class="section-title">
+
+            EXPLORE POR
+
+            <span>
+                CATEGORIA
+            </span>
+
+        </h2>
+
+
+        <div class="category-container">
+
+
+            <!-- TODOS -->
+
+            <button
+                class="category-card active"
+                data-category="all"
+                type="button"
+            >
+
+                <span>
+                    🔥
+                </span>
+
+                <h3>
+                    Todos
+                </h3>
+
+                <p>
+                    Veja todos os produtos.
+                </p>
+
+            </button>
+
+
+            <!-- CONSOLES -->
+
+            <button
+                class="category-card"
+                data-category="console"
+                type="button"
+            >
+
+                <span>
+                    🎮
+                </span>
+
+                <h3>
+                    Consoles
+                </h3>
+
+                <p>
+                    PlayStation e muito mais.
+                </p>
+
+            </button>
+
+
+            <!-- PC -->
+
+            <button
+                class="category-card"
+                data-category="pc"
+                type="button"
+            >
+
+                <span>
+                    🖥️
+                </span>
+
+                <h3>
+                    PC Gamer
+                </h3>
+
+                <p>
+                    Máximo desempenho.
+                </p>
+
+            </button>
+
+
+            <!-- ACESSÓRIOS -->
+
+            <button
+                class="category-card"
+                data-category="accessory"
+                type="button"
+            >
+
+                <span>
+                    🎧
+                </span>
+
+                <h3>
+                    Acessórios
+                </h3>
+
+                <p>
+                    Complete seu setup.
+                </p>
+
+            </button>
+
+
+            <!-- GAMES -->
+
+            <button
+                class="category-card"
+                data-category="game"
+                type="button"
+            >
+
+                <span>
+                    👾
+                </span>
+
+                <h3>
+                    Games
+                </h3>
+
+                <p>
+                    Diversão sem limites.
+                </p>
+
+            </button>
+
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- ========================================
+         PRODUTOS
+    ========================================= -->
+
+    <section
+        class="products"
+        id="produtos"
+    >
+
+
+        <p class="section-small">
+
+            MAIS PROCURADOS
+
+        </p>
+
+
+        <h2 class="section-title">
+
+            DESTAQUES
+
+            <span>
+                GAMER
+            </span>
+
+        </h2>
+
+
+
+        <!-- PESQUISA -->
+
+        <div class="search-container">
+
+            <input
+                type="text"
+                id="search-input"
+                placeholder="🔍 Pesquisar produto..."
+            >
+
+        </div>
+
+
+
+        <!-- LISTA DE PRODUTOS -->
+
+        <div
+            class="product-grid"
+            id="product-grid"
+        >
+
+
+            <!-- PRODUTO 1 -->
+
+            <div
+                class="product-card"
+                data-category="console"
+                data-name="PlayStation 5"
+                data-price="3999"
+            >
+
+                <div class="product-badge">
+
+                    🎮 NOVO
+
+                </div>
+
+
+                <div class="product-image">
+
+                    🎮
+
+                </div>
+
+
+                <div class="product-info">
+
+
+                    <span class="product-category">
+
+                        CONSOLE
+
+                    </span>
+
+
+                    <h3>
+
+                        PlayStation 5
+
+                    </h3>
+
+
+                    <p>
+
+                        Console de nova geração.
+
+                    </p>
+
+
+                    <div class="product-bottom">
+
+
+                        <strong>
+
+                            R$ 3.999,00
+
+                        </strong>
+
+
+                        <button
+                            class="add-cart"
+                            type="button"
+                        >
+
+                            ADICIONAR
+
+                        </button>
+
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+
+
+            <!-- PRODUTO 2 -->
+
+            <div
+                class="product-card"
+                data-category="pc"
+                data-name="PC Gamer RGB"
+                data-price="5500"
+            >
+
+                <div class="product-badge">
+
+                    🔥 HOT
+
+                </div>
+
+
+                <div class="product-image">
+
+                    🖥️
+
+                </div>
+
+
+                <div class="product-info">
+
+
+                    <span class="product-category">
+
+                        PC GAMER
+
+                    </span>
+
+
+                    <h3>
+
+                        PC Gamer RGB
+
+                    </h3>
+
+
+                    <p>
+
+                        Alto desempenho para jogos.
+
+                    </p>
+
+
+                    <div class="product-bottom">
+
+
+                        <strong>
+
+                            R$ 5.500,00
+
+                        </strong>
+
+
+                        <button
+                            class="add-cart"
+                            type="button"
+                        >
+
+                            ADICIONAR
+
+                        </button>
+
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+
+
+            <!-- PRODUTO 3 -->
+
+            <div
+                class="product-card"
+                data-category="accessory"
+                data-name="Headset Gamer"
+                data-price="299"
+            >
+
+                <div class="product-badge">
+
+                    🎧 -25%
+
+                </div>
+
+
+                <div class="product-image">
+
+                    🎧
+
+                </div>
+
+
+                <div class="product-info">
+
+
+                    <span class="product-category">
+
+                        ACESSÓRIO
+
+                    </span>
+
+
+                    <h3>
+
+                        Headset Gamer
+
+                    </h3>
+
+
+                    <p>
+
+                        Áudio imersivo para seus jogos.
+
+                    </p>
+
+
+                    <div class="product-bottom">
+
+
+                        <strong>
+
+                            R$ 299,00
+
+                        </strong>
+
+
+                        <button
+                            class="add-cart"
+                            type="button"
+                        >
+
+                            ADICIONAR
+
+                        </button>
+
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+
+
+            <!-- PRODUTO 4 -->
+
+            <div
+                class="product-card"
+                data-category="accessory"
+                data-name="Teclado Mecânico RGB"
+                data-price="450"
+            >
+
+                <div class="product-badge">
+
+                    ⌨️ HOT
+
+                </div>
+
+
+                <div class="product-image">
+
+                    ⌨️
+
+                </div>
+
+
+                <div class="product-info">
+
+
+                    <span class="product-category">
+
+                        ACESSÓRIO
+
+                    </span>
+
+
+                    <h3>
+
+                        Teclado Mecânico RGB
+
+                    </h3>
+
+
+                    <p>
+
+                        Iluminação RGB e switches mecânicos.
+
+                    </p>
+
+
+                    <div class="product-bottom">
+
+
+                        <strong>
+
+                            R$ 450,00
+
+                        </strong>
+
+
+                        <button
+                            class="add-cart"
+                            type="button"
+                        >
+
+                            ADICIONAR
+
+                        </button>
+
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+
+
+            <!-- PRODUTO 5 -->
+
+            <div
+                class="product-card"
+                data-category="game"
+                data-name="Cyber Game"
+                data-price="199"
+            >
+
+                <div class="product-badge">
+
+                    👾 NOVO
+
+                </div>
+
+
+                <div class="product-image">
+
+                    🕹️
+
+                </div>
+
+
+                <div class="product-info">
+
+
+                    <span class="product-category">
+
+                        GAME
+
+                    </span>
+
+
+                    <h3>
+
+                        Cyber Game
+
+                    </h3>
+
+
+                    <p>
+
+                        Uma aventura futurista.
+
+                    </p>
+
+
+                    <div class="product-bottom">
+
+
+                        <strong>
+
+                            R$ 199,00
+
+                        </strong>
+
+
+                        <button
+                            class="add-cart"
+                            type="button"
+                        >
+
+                            ADICIONAR
+
+                        </button>
+
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+
+
+            <!-- PRODUTO 6 -->
+
+            <div
+                class="product-card"
+                data-category="accessory"
+                data-name="Mouse Gamer RGB"
+                data-price="180"
+            >
+
+                <div class="product-badge">
+
+                    🖱️ -30%
+
+                </div>
+
+
+                <div class="product-image">
+
+                    🖱️
+
+                </div>
+
+
+                <div class="product-info">
+
+
+                    <span class="product-category">
+
+                        ACESSÓRIO
+
+                    </span>
+
+
+                    <h3>
+
+                        Mouse Gamer RGB
+
+                    </h3>
+
+
+                    <p>
+
+                        Precisão e velocidade.
+
+                    </p>
+
+
+                    <div class="product-bottom">
+
+
+                        <strong>
+
+                            R$ 180,00
+
+                        </strong>
+
+
+                        <button
+                            class="add-cart"
+                            type="button"
+                        >
+
+                            ADICIONAR
+
+                        </button>
+
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- ========================================
+         MONTE SEU SETUP
+    ========================================= -->
+
+    <section
+        class="setup"
+        id="setup"
+    >
+
+
+        <h2 class="section-title">
+
+            MONTE SEU
+
+            <span>
+                SETUP
+            </span>
+
+        </h2>
+
+
+        <p class="setup-description">
+
+            Escolha os equipamentos
+            para montar seu setup gamer.
+
+        </p>
+
+
+        <div class="setup-container">
+
+
+            <!-- PROCESSADOR -->
+
+            <label>
+
+                Processador
+
+                <select class="setup-item">
+
+                    <option value="0">
+
+                        Escolha
+
+                    </option>
+
+
+                    <option value="1200">
+
+                        Ryzen Gamer - R$ 1.200
+
+                    </option>
+
+
+                    <option value="1800">
+
+                        Intel Gamer - R$ 1.800
+
+                    </option>
+
+                </select>
+
+            </label>
+
+
+
+            <!-- PLACA -->
+
+            <label>
+
+                Placa de Vídeo
+
+                <select class="setup-item">
+
+                    <option value="0">
+
+                        Escolha
+
+                    </option>
+
+
+                    <option value="2500">
+
+                        RTX Gamer - R$ 2.500
+
+                    </option>
+
+
+                    <option value="4000">
+
+                        RTX Pro - R$ 4.000
+
+                    </option>
+
+                </select>
+
+            </label>
+
+
+
+            <!-- MEMÓRIA -->
+
+            <label>
+
+                Memória RAM
+
+                <select class="setup-item">
+
+                    <option value="0">
+
+                        Escolha
+
+                    </option>
+
+
+                    <option value="350">
+
+                        16GB - R$ 350
+
+                    </option>
+
+
+                    <option value="700">
+
+                        32GB - R$ 700
+
+                    </option>
+
+                </select>
+
+            </label>
+
+
+
+            <!-- TOTAL -->
+
+            <div class="setup-total">
+
+                TOTAL:
+
+                <span id="setup-price">
+
+                    R$ 0,00
+
+                </span>
+
+            </div>
+
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- ========================================
+         OFERTA SETUP
+    ========================================= -->
+
+    <section class="setup-offer">
+
+
+        <div class="setup-offer-content">
+
+
+            <p>
+
+                ⚡ OFERTA ESPECIAL
+
+            </p>
+
+
+            <h2>
+
+                MONTE SEU
+
+                <span>
+                    SETUP GAMER
+                </span>
+
+            </h2>
+
+
+            <p>
+
+                Aproveite descontos exclusivos
+                e deixe seu setup ainda mais incrível.
+
+            </p>
+
+
+            <a
+                href="#setup"
+                class="btn-primary"
+            >
+
+                MONTAR SETUP →
+
+            </a>
+
+
+        </div>
+
+
+        <div class="setup-offer-discount">
+
+            <span>
+
+                ATÉ
+
+            </span>
+
+
+            <strong>
+
+                50%
+
+            </strong>
+
+
+            <span>
+
+                OFF
+
+            </span>
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- ========================================
+         NEWSLETTER
+    ========================================= -->
+
+    <section
+        class="newsletter"
+        id="contato"
+    >
+
+
+        <h2>
+
+            ENTRE PARA O TIME
+
+            <span>
+                GAMEZONE
+            </span>
+
+        </h2>
+
+
+        <p>
+
+            Receba novidades,
+            promoções e lançamentos.
+
+        </p>
+
+
+        <form id="newsletter-form">
+
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Digite seu e-mail"
+                required
+            >
+
+
+            <button type="submit">
+
+                INSCREVER-SE
+
+            </button>
+
+
+        </form>
+
+
+    </section>
+
+
+
+    <!-- ========================================
+         OVERLAY DO CARRINHO
+    ========================================= -->
+
+    <div
+        class="cart-overlay"
+        id="cart-overlay"
+    ></div>
+
+
+
+    <!-- ========================================
+         CARRINHO
+    ========================================= -->
+
+    <aside
+        class="cart"
+        id="cart"
+    >
+
+
+        <div class="cart-header">
+
+
+            <h2>
+
+                🛒 SEU CARRINHO
+
+            </h2>
+
+
+            <button
+                id="close-cart"
+                type="button"
+            >
+
+                ✕
+
+            </button>
+
+
+        </div>
+
+
+
+        <!-- ITENS -->
+
+        <div id="cart-items">
+
+
+            <p class="empty-cart">
+
+                Seu carrinho está vazio.
+
+            </p>
+
+
+        </div>
+
+
+
+        <!-- RODAPÉ -->
+
+        <div class="cart-footer">
+
+
+            <h3>
+
+                Total:
+
+                <span id="cart-total">
+
+                    R$ 0,00
+
+                </span>
+
+            </h3>
+
+
+            <button
+                id="checkout-button"
+                type="button"
+            >
+
+                FINALIZAR COMPRA
+
+            </button>
+
+
+        </div>
+
+
+    </aside>
+
+
+
+    <!-- ========================================
+         LOGIN
+    ========================================= -->
+
+    <div
+        class="login-overlay"
+        id="loginOverlay"
+    >
+
+
+        <div class="login-modal">
+
+
+            <button
+                class="close-login"
+                id="closeLogin"
+                type="button"
+            >
+
+                ✕
+
+            </button>
+
+
+            <h2>
+
+                BEM-VINDO DE VOLTA
+
+            </h2>
+
+
+            <p>
+
+                Entre na sua conta gamer.
+
+            </p>
+
+
+            <form id="loginForm">
+
+
+                <input
+                    type="email"
+                    id="loginEmail"
+                    placeholder="Seu e-mail"
+                    required
+                >
+
+
+                <input
+                    type="password"
+                    id="loginPassword"
+                    placeholder="Sua senha"
+                    required
+                >
+
+
+                <button type="submit">
+
+                    ENTRAR
+
+                </button>
+
+
+            </form>
+
+
+        </div>
+
+
+    </div>
+
+
+
+   <!-- ========================================
+     RODAPÉ
+======================================== -->
+
+<footer>
+
+    <div class="footer-container">
+
+        <!-- ========================================
+             SOBRE A GAMEZONE
+        ========================================= -->
+
+        <div class="footer-about">
+
+            <h2 class="footer-logo">
+                GAME<span>ZONE</span>
+            </h2>
+
+            <p>
+                Seu universo gamer começa aqui.
+                Produtos, acessórios, tecnologia
+                e tudo para elevar o nível do seu jogo.
+            </p>
+
+            <div class="social-links">
+
+                <a href="#inicio" title="Início">
+                    🎮
+                </a>
+
+                <a href="#produtos" title="Produtos">
+                    🛒
+                </a>
+
+                <a href="#contato" title="Contato">
+                    📧
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- ========================================
+             LINKS RÁPIDOS
+        ========================================= -->
+
+        <div class="footer-column">
+
+            <h3>NAVEGAÇÃO</h3>
+
+            <a href="#inicio">
+                Início
+            </a>
+
+            <a href="#categorias">
+                Categorias
+            </a>
+
+            <a href="#produtos">
+                Produtos
+            </a>
+
+            <a href="#setup">
+                Monte seu Setup
+            </a>
+
+            <a href="#ofertas">
+                Ofertas
+            </a>
+
+        </div>
+
+
+        <!-- ========================================
+             INFORMAÇÕES
+        ========================================= -->
+
+        <div class="footer-column">
+
+            <h3>INFORMAÇÕES</h3>
+
+            <a href="#">
+                Sobre nós
+            </a>
+
+            <a href="#">
+                Entregas
+            </a>
+
+            <a href="#">
+                Trocas e devoluções
+            </a>
+
+            <a href="#">
+                Política de privacidade
+            </a>
+
+            <a href="#contato">
+                Contato
+            </a>
+
+        </div>
+
+
+        <!-- ========================================
+             CRIADORES
+        ========================================= -->
+
+        <div class="footer-creators">
+
+            <h3>CRIADORES</h3>
+
+            <p class="creators-text">
+                Conheça quem desenvolveu este projeto. 🚀
+            </p>
+
+
+            <!-- ========================================
+                 CRIADORA 1 - GABRIELE
+            ========================================= -->
+
+            <a
+                href="https://www.instagram.com/gabrielee_ale/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="creator-card"
+            >
+
+                <img
+                    src="images/gabi.JPG"
+                    alt="Foto de @gabrielee_ale"
+                >
+
+                <div>
+
+                    <strong>
+                        @gabrielee_ale
+                    </strong>
+
+                    <span>
+                        Criadora & Desenvolvedora
+                    </span>
+
+                </div>
+
+            </a>
+
+
+            <!-- ========================================
+                 CRIADOR 2 - THEO
+            ========================================= -->
+
+            <a
+                href="https://www.instagram.com/theobreetas/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="creator-card"
+            >
+
+                <img
+                    src="images/theo.JPG"
+                    alt="Foto de @theobreetas"
+                >
+
+                <div>
+
+                    <strong>
+                        @theobreetas
+                    </strong>
+
+                    <span>
+                        Criador & Desenvolvedor
+                    </span>
+
+                </div>
+
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- ========================================
+         PARTE INFERIOR DO RODAPÉ
+    ========================================= -->
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 GAMEZONE. Todos os direitos reservados.
+        </p>
+
+
+        <p class="created-by">
+
+            Criado com 🎮 e 💜 por
+
+            <a
+                href="https://www.instagram.com/gabrielee_ale/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                @gabrielee_ale
+            </a>
+
+            <span>&</span>
+
+            <a
+                href="https://www.instagram.com/theobreetas/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                @theobreetas
+            </a>
+
+        </p>
+
+    </div>
+
+</footer>
